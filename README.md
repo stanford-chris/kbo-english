@@ -4,6 +4,10 @@ A Bluesky bot posting English-language KBO League (Korean baseball) updates.
 
 Posts to [@kbo-english.bsky.social](https://bsky.app/profile/kbo-english.bsky.social).
 
+> **Paused since 3 November 2026.** Naver Sports' API, the bot's main source,
+> stopped answering it on 27 October, so every scheduled job is switched off. The
+> rest of this file describes how the bot runs when it is on.
+
 ## Post types
 
 - schedule — a pre-game thread: tonight's matchups and start times (KST), with
